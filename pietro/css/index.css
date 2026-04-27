@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(#0058caa4, #1797be) ;
+}
+
+h1{
+    text-align: center;
+    margin-top: 10vh;
+    font-size: 2.2rem;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+section{
+    text-align: center;
+    margin-top: 10vh;
+    font-size: 1.5rem;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+button{
+    margin-left: 40%;
+    margin-top: 20vh;
+    width: 20%;
+    height: 7vh;
+    border-radius: 15px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 1rem;
+    background:linear-gradient(#585858ec, #ffffff);
+    
+}
